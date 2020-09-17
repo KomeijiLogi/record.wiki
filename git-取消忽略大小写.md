@@ -1,0 +1,1 @@
+git config core.ignorecase false 将git 默认忽略大小写修改关闭，这样文件名由小写转换成大写会被嗅探到
